@@ -1,0 +1,10 @@
+const express=require('express')
+
+const Router=express.Router()
+
+const usercontroller=require('../controllers/usercontroller')
+
+Router.post('/userreg',usercontroller.registeruser)
+Router.post('/userlogin',usercontroller.login)
+
+module.exports=Router
